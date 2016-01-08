@@ -10,7 +10,7 @@
  * 文章标题需包含作者名称、写作日期。
  * and more...
 
-#### [Git 技巧]()
+#### [Git 使用技巧](https://github.com/seafarer-team/blog/wiki/Git 使用技巧)
 
 #### [and more...]()
  
