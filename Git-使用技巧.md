@@ -1,2 +1,2 @@
 ## Git 使用技巧
-* [忽略已跟踪文件的更改]()
+* [忽略已跟踪文件的更改](https://github.com/seafarer-team/blog/wiki/忽略已跟踪文件的更改)
