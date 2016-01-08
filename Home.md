@@ -1,1 +1,1 @@
-## Seafarer team blog.
+## Seafarer team blog:monkey:.
