@@ -10,8 +10,8 @@
  * 文章标题需包含作者名称、写作日期。
  * and more...
 
-#### [category one]()
- * [post one]()
+#### [Git 技巧]()
+ * [忽略已跟踪文件的更改]()
  * [post two]()
 
 #### [category two]()
