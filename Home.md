@@ -12,7 +12,7 @@
 
 #### [Git 使用技巧](https://github.com/seafarer-team/blog/wiki/Git 使用技巧)
 
-#### [and more...]()
+#### and more...
  
 ## authors
 * [dusthub]()
