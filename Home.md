@@ -15,5 +15,5 @@
 #### and more...
  
 ## authors
-* [dusthub]()
+* [dusthub](https://github.com/MeicaiRose)
 * and more...
