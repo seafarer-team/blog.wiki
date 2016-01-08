@@ -11,13 +11,9 @@
  * and more...
 
 #### [Git 技巧]()
- * [忽略已跟踪文件的更改]()
- * [post two]()
 
-#### [category two]()
- * [post one]()
- * [post two]()
-
+#### [and more...]()
+ 
 ## authors
 * [dusthub]()
 * and more...
