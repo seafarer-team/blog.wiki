@@ -1,5 +1,5 @@
-#auto display current branch(by dusthub 2014-08-05)
-__mikespook_ps1() {
+__mikespook_ps1()
+{
     local none='\[\033[00m\]'
     local g='\[\033[0;32m\]'
     local c='\[\033[0;36m\]'
