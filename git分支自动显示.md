@@ -1,5 +1,5 @@
-__mikespook_ps1()
-{
+```javascript
+__mikespook_ps1() {
     local none='\[\033[00m\]'
     local g='\[\033[0;32m\]'
     local c='\[\033[0;36m\]'
@@ -18,3 +18,4 @@ __mikespook_ps1()
 }
 
 export PS1=$(__mikespook_ps1)
+```
