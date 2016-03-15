@@ -19,3 +19,5 @@ __mikespook_ps1() {
 
 export PS1=$(__mikespook_ps1)
 ```
+
+对于ubuntu用户来说，将以上shell code加入~/.bashrc文件即可
